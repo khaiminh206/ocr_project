@@ -1,0 +1,10 @@
+smart_expense_tracker/      <-- Thư mục gốc bạn đang mở
+│
+├── .gitignore              <-- File bạn vừa tạo
+├── README.md               <-- Tạo file này (để viết hướng dẫn sau này)
+├── app.py                  <-- Tạo file này (Code chính chạy web)
+├── requirements.txt        <-- Tạo file này (Danh sách thư viện)
+│
+├── data/                   <-- Tạo folder này (để chứa ảnh hóa đơn test)
+├── utils/                  <-- Tạo folder này (để chứa code xử lý phụ)
+└── venv/                   <-- Folder này máy tự tạo, kệ nó
