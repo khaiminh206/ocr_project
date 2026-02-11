@@ -1,4 +1,16 @@
+
 venv/
+env/
+
+
 __pycache__/
-*.DS_Store
+*.pyc
+
+
+.env
 *.env
+
+*.db
+*.sqlite3
+
+.DS_Store
